@@ -27,10 +27,10 @@ para depois. Mantenha este arquivo em dia a cada etapa.
 
 | | Versão | Onde |
 | --- | --- | --- |
-| Oficial | **1.5**, publicada em 14/11/2026 | `main` = tag `v1.5` (225698b), https://webersoncosta.github.io/Dados-de-Arkham/; mesa oficial em https://mesa-arkham.mesa-arkham.workers.dev (a mesma da 1.4: o servidor não mudou) |
-| Desenvolvimento | **1.6**: a logo nova em 3D nos ícones do app e na prévia dos links (o convite da mesa), em teste com Weberson | `desenvolvimento`; endereço de teste com o envio `teste 18` |
+| Oficial | **1.6**, publicada em 15/11/2026 | `main` = tag `v1.6`, https://webersoncosta.github.io/Dados-de-Arkham/; mesa oficial em https://mesa-arkham.mesa-arkham.workers.dev (a mesma da 1.4: o servidor não mudou) |
+| Desenvolvimento | depois da 1.6: a próxima etapa espera o pedido de Weberson | `desenvolvimento`; endereço de teste com o envio `teste 18` (a 1.6) |
 
-Versões publicadas (tags): `v1.0` (3ac132c), `v1.1` (94cafb6), `v1.2` (d41a027), `v1.3` (fb4481a), `v1.4` (caf3124) e `v1.5` (225698b). A 1.1
+Versões publicadas (tags): `v1.0` (3ac132c), `v1.1` (94cafb6), `v1.2` (d41a027), `v1.3` (fb4481a), `v1.4` (caf3124), `v1.5` (225698b) e `v1.6`. A 1.1
 trouxe: vários dados juntos (fórmulas como 2d6 + 6), o 1d3, atalhos e fórmulas favoritas, os modos
 dado único e montagem, as atualizações sem mistura de versões e o número da versão no canto. A 1.2
 trouxe a mesa compartilhada (fase 2), com os valores do investigador. A 1.3 trouxe a física nova dos
@@ -38,18 +38,18 @@ dados: menores (82%), sem tremor, empurrões mais raros e mais discretos, e a me
 qualquer aparelho. A 1.4 trouxe a fase 3 da mesa compartilhada, versão enxuta: os alertas do
 Guardião (SAN e PV) e tirar um lugar da mesa. A 1.5 ajustou os alertas (o aviso some sozinho; o
 histórico só apaga no "Apagar") e consertou a folha dos valores que fechava ao clicar num campo, no
-PC.
+PC. A 1.6 trouxe a logo nova, em 3D, nos ícones do app e na prévia dos links (o convite da mesa).
 
 - Próximo envio para o teste: subir o `RELEASE` do `sw.js` para 19.
-- **Trabalho atual (15/11/2026): a logo nova.** Weberson pediu para trocar a logo desenhada (o d20
+- **A logo nova (versão 1.6, publicada em 15/11/2026).** Weberson pediu para trocar a logo desenhada (o d20
   de osso com o olho, os tentáculos e o círculo de sigilos, feita por `tools/icone.html`) por uma
   logo 3D do mesmo tema, que ele pôs em `icons/logo3D.jpg` (1024 × 1024). Os ícones agora saem dela
   por `tools/icones.ps1` (veja "Ícones"); o `tools/icone.html` saiu (o desenho antigo está no
   histórico, na tag `v1.5`). No envio `teste 17`. Weberson perguntou se a logo do convite da mesa
   (a prévia do link no Discord) também tinha mudado: ainda não, porque a prévia usa o ícone do
   endereço oficial. No envio `teste 18`, a prévia ganhou uma imagem própria, leve e com nome novo
-  (`icons/preview.jpg`), que aparece nos convites depois de publicar. Falta Weberson conferir e dar o
-  "pode publicar" (o servidor não mudou).
+  (`icons/preview.jpg`), que aparece nos convites depois de publicar. Publicada com o "pode publicar"
+  dele; o servidor não mudou, e a mesa oficial ficou como estava.
 - **Ajustes depois da 1.4 (versão 1.5, publicada em 14/11/2026; envio `teste 16`).** Weberson
   pediu: os alertas não precisam ficar para sempre; o aviso no alto some sozinho depois de alguns
   segundos se ninguém tocar em "Entendi"; no histórico, o alerta só sai por uma ação de propósito do
