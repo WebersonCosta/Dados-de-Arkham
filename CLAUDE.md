@@ -685,6 +685,12 @@ rótulo, os valores e a ficha)
   aba ocupada só responde quando o lote dela termina.
 - No painel de navegador do Claude, se o painel estiver escondido, as capturas de tela podem vir
   atrasadas (tire duas). Os avisos "Blocked call to navigator.vibrate" nos testes são normais.
+- Desde 10/12/2026 (envio `teste 20`), o painel de navegador do Claude recusa o registro do `sw.js`
+  ("An unknown error occurred when fetching the script."), também no endereço oficial, que não mudou:
+  o `sw.js` publicado vem com 200 e igual ao da pasta. Sem ele, o canto mostra "teste" sem o número
+  do envio. Para conferir um envio: o `RELEASE` do `sw.js` publicado (`curl`) e a página aberta no
+  painel. Logo depois de um envio, o GitHub pode responder 503 em alguns arquivos por alguns
+  segundos: recarregue.
 - Alertas do Guardião e ficha: `node --test tests/alertas.test.js tests/ficha.test.js` (na pasta do
   projeto; o Node 24 lê os arquivos do app como módulos sem precisar de package.json, mas não aceita
   só a pasta `tests/`: liste os arquivos). Para testar o "Salvar em arquivo" no navegador sem baixar
