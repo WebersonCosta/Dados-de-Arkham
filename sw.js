@@ -6,9 +6,11 @@
 
 // O endereço oficial e o de teste ficam no mesmo site (webersoncosta.github.io) e dividem o mesmo
 // lugar de guardar: cada um usa nomes próprios e só apaga as suas próprias cópias antigas.
-const TEST = self.location.pathname.toLowerCase().startsWith('/dados-de-arkham-teste/');
-const PREFIX = TEST ? 'dados-de-arkham-teste-v' : 'dados-de-arkham-v';
-const RELEASE = 26;   // suba a cada envio (teste ou oficial): é o que avisa os aparelhos que há versão nova
+// Até a 1.6 o app morava em /Dados-de-Arkham/, com cópias "dados-de-arkham-v…": quem as apaga é o sw.js que
+// ficou lá (tools/endereco-antigo), e por isso os nomes daqui são outros.
+const TEST = self.location.pathname.toLowerCase().startsWith('/badluck-teste/');
+const PREFIX = TEST ? 'badluck-teste-v' : 'badluck-v';
+const RELEASE = 27;   // suba a cada envio (teste ou oficial): é o que avisa os aparelhos que há versão nova
 const CACHE = PREFIX + RELEASE;
 const APP_FILES = [
   './', 'index.html', TEST ? 'manifest-teste.webmanifest' : 'manifest.webmanifest',

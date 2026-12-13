@@ -3,7 +3,7 @@
   "short_name": "BadLuck Teste",
   "description": "Versão de teste do rolador de dados 3D à luz de velas.",
   "lang": "pt-BR",
-  "id": "/Dados-de-Arkham-teste/",
+  "id": "/badluck-teste/",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",

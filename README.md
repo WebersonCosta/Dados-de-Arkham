@@ -1,16 +1,16 @@
 # BadLuck
 
-Até a versão 1.6, o app se chamava **Dados de Arkham**; o endereço e os repositórios ainda têm esse
-nome.
+Até a versão 1.6, o app se chamava **Dados de Arkham** e morava noutro endereço, que agora leva a este
+(veja "O endereço antigo").
 
 Rolador de dados 3D para RPG, feito para abrir no navegador do celular e instalar na tela inicial.
 Dados: d4, d6, d8, d10, d12, d20 e d100 (dois d10: dezenas + unidades). Dá para rolar vários dados
 juntos com um número fixo (como "2d6 + 6"), e há o 1d3 e os dados de bônus e de penalidade de
 Call of Cthulhu (7ª edição).
 
-**Endereço do app:** https://webersoncosta.github.io/Dados-de-Arkham/
+**Endereço do app:** https://webersoncosta.github.io/badluck/
 
-**Endereço de teste** (próxima versão, ainda em teste): https://webersoncosta.github.io/Dados-de-Arkham-teste/
+**Endereço de teste** (próxima versão, ainda em teste): https://webersoncosta.github.io/badluck-teste/
 
 **Guia de uso** (todas as funções e as limitações atuais): [`docs/guia-de-uso.md`](docs/guia-de-uso.md)
 
@@ -153,18 +153,17 @@ plano completo está em `docs/plano-mesa-compartilhada.md`).
   Guardião tem **Encerrar a mesa**, que tira todos e apaga a mesa. Uma mesa sem uso se apaga
   sozinha 6 horas depois.
 - Para testar vários jogadores num computador só: no endereço de teste, acrescente `?aba` ao
-  endereço (por exemplo `https://webersoncosta.github.io/Dados-de-Arkham-teste/?aba`). Cada aba
+  endereço (por exemplo `https://webersoncosta.github.io/badluck-teste/?aba`). Cada aba
   aberta assim conta como um aparelho diferente.
 
 ## Ficha do investigador
 
-No endereço de teste (desde o envio "teste 19"), ainda não publicada. O botão **Ficha**, no alto, abre a
-ficha do investigador: um formulário como a ficha de papel da 7ª edição, com as contas já feitas.
-Funciona dentro e fora de uma mesa. Desde o envio "teste 22", ela aparece num papel antigo, claro e
-amarelado, com tinta escura, para ler sem cansar a vista; o resto do app continua à luz das velas.
-Desde o envio "teste 25", ela tem os dois lados, trocados pelos botões **Frente** e **Verso**, no alto.
-Desde o envio "teste 26", a mesa de dados descansa enquanto a ficha está aberta no celular, e a ficha rola
-mais leve; se os dados ainda estiverem rolando, o resultado sai normalmente.
+O botão **Ficha**, no alto, abre a ficha do investigador: um formulário como a ficha de papel da 7ª
+edição, com as contas já feitas. Funciona dentro e fora de uma mesa. Ela aparece num papel antigo, claro
+e amarelado, com tinta escura, para ler sem cansar a vista; o resto do app continua à luz das velas. Tem
+os dois lados, trocados pelos botões **Frente** e **Verso**, no alto. No celular, a mesa de dados descansa
+enquanto a ficha está aberta, e a ficha rola mais leve; se os dados ainda estiverem rolando, o resultado
+sai normalmente.
 
 - **Época:** no alto, **Década de 1920** ou **Era Moderna**. As contas são as mesmas; a época muda
   as perícias impressas (a moderna tem Eletrônica e Usar Computadores e não traz Cavalgar, que pode
@@ -196,7 +195,7 @@ mais leve; se os dados ainda estiverem rolando, o resultado sai normalmente.
   (Salvar em Arquivos, mandar no WhatsApp…). **Abrir arquivo** lê a ficha de volta, também em outro
   aparelho. A tabela "Valores derivados" do arquivo tem as colunas "Máximo" e "Atual". O arquivo só tem
   texto: o fundo claro ou escuro é o do programa em que ele é aberto.
-- **PDF** (desde o envio "teste 23"): **Salvar em PDF** faz uma folha A4, frente e verso, com a ficha
+- **PDF:** **Salvar em PDF** faz uma folha A4, frente e verso, com a ficha
   inteira, no mesmo papel claro e com as mesmas letras, para ler fora do app e imprimir (na impressão, o
   papel antigo fica de fora, nos leitores de PDF que sabem disso). As linhas que sobram são para escrever
   à mão; textos compridos demais continuam em outra página. O app não abre o PDF de volta. O primeiro
@@ -224,13 +223,13 @@ O app tem dois endereços:
 
 | | Endereço | Para quê |
 | --- | --- | --- |
-| **Oficial** | https://webersoncosta.github.io/Dados-de-Arkham/ | A versão publicada, que os amigos usam |
-| **Teste** | https://webersoncosta.github.io/Dados-de-Arkham-teste/ | A próxima versão, para testar antes de publicar |
+| **Oficial** | https://webersoncosta.github.io/badluck/ | A versão publicada, que os amigos usam |
+| **Teste** | https://webersoncosta.github.io/badluck-teste/ | A próxima versão, para testar antes de publicar |
 
 O nome do app e o número da versão aparecem pequenos no canto de baixo da tela, à direita (por
 exemplo, `BadLuck · v1.7`; até a 1.6, só o número, e o nome ficava grande no alto da tela).
 No endereço de teste eles vêm em vermelho, com a palavra "teste" e o número do envio
-(`BadLuck · v1.7 · teste 26`). Esse número sobe a cada envio: é o jeito de saber se a versão nova
+(`BadLuck · v1.7 · teste 27`). Esse número sobe a cada envio: é o jeito de saber se a versão nova
 já chegou.
 
 **O fluxo**
@@ -256,7 +255,7 @@ atualizado", com arquivos novos misturados com antigos.
 **Voltar para uma versão anterior**
 
 Cada versão publicada fica marcada no GitHub, na lista de
-[tags](https://github.com/WebersonCosta/Dados-de-Arkham/tags) (a primeira é a `v1.0`). Se algo
+[tags](https://github.com/WebersonCosta/badluck/tags) (a primeira é a `v1.0`). Se algo
 der errado, diga, por exemplo, **"volte o app oficial para a versão 1.0"**. Em cerca de um minuto
 o endereço oficial volta a mostrar aquela versão, e o trabalho novo continua guardado na linha de
 desenvolvimento, para ser corrigido e publicado depois.
@@ -267,14 +266,22 @@ O teste fica num endereço fora do app oficial, tem outro nome ("BadLuck Teste")
 as suas preferências e a sua cópia para uso sem internet. Dá para abrir e até instalar o teste sem
 mexer no app oficial que os amigos têm na tela inicial.
 
+**O endereço antigo**
+
+Até a versão 1.6, o app morava em `/Dados-de-Arkham/` (e o teste em `/Dados-de-Arkham-teste/`). Os dois
+endereços continuam no ar só para levar ao novo: quem chega pelo navegador vai direto, com o código da
+mesa junto, se for um convite; quem toca no ícone antigo da tela inicial vê um aviso com os passos para
+trocá-lo. **Não apague nem renomeie os repositórios antigos no GitHub:** são eles que fazem isso. Voltar o
+app para uma versão até a 1.6 exige um cuidado a mais (veja "Para quem mexe no código").
+
 **Para quem mexe no código**
 
 - `main` é a versão oficial: o GitHub Pages deste repositório publica a `main`.
 - `desenvolvimento` é a versão em teste. O repositório
-  [Dados-de-Arkham-teste](https://github.com/WebersonCosta/Dados-de-Arkham-teste) existe só para
+  [badluck-teste](https://github.com/WebersonCosta/badluck-teste) existe só para
   o endereço de teste. Para atualizá-lo, a `main` dele ganha um commit com os arquivos da
   `desenvolvimento`, sem reescrever histórico (o atalho `teste` é criado uma vez com
-  `git remote add teste https://github.com/WebersonCosta/Dados-de-Arkham-teste.git`):
+  `git remote add teste https://github.com/WebersonCosta/badluck-teste.git`):
   ```sh
   git fetch teste
   c=$(git commit-tree "desenvolvimento^{tree}" -p teste/main -m "Teste: $(git log -1 --format='%s (%h)' desenvolvimento)")
@@ -301,6 +308,18 @@ mexer no app oficial que os amigos têm na tela inicial.
   git commit -m "Volta para a versão X.Y"
   git push origin main
   git switch desenvolvimento
+  ```
+  As versões até a 1.6 só conhecem o endereço antigo: depois do `git restore`, refaça nelas o que a 1.7
+  mudou por causa do endereço (`index.html`, `sw.js` com um `RELEASE` maior que o último e os dois
+  manifestos), antes do commit.
+- **A página do endereço antigo** fica em `tools/endereco-antigo/` e vai para a `main` dos dois
+  repositórios antigos (os atalhos `antigo` e `antigo-teste`), por cima do que está lá:
+  ```sh
+  for r in antigo antigo-teste; do
+    git fetch $r
+    c=$(git commit-tree "desenvolvimento:tools/endereco-antigo" -p $r/main -m "O app mudou de endereço")
+    git push $r "$c:refs/heads/main"
+  done
   ```
 - **Servidor da mesa compartilhada** (pasta `server/`, no Cloudflare; precisa do Node.js e do
   login feito uma vez com `npx wrangler@4.151.3 login`). Os comandos rodam dentro de `server/`:
@@ -394,6 +413,8 @@ O restante:
 - `src/lib/`: ferramentas pequenas usadas em todo o app, entre elas o gerador de PDF (`pdf.js`), que
   não usa nenhuma biblioteca.
 - `tools/servidor-local.py` e `tools/servidor-caminhos.py`: só para testar no computador.
+- `tools/endereco-antigo/`: a página que fica nos endereços antigos e leva aos novos, e o `sw.js` que
+  desliga a cópia antiga guardada nos aparelhos.
 - `tools/medir-dados.js`: mede a física no computador (tempo até o resultado, empurrões, tremor e
   se as faces saem por igual), com centenas de lances de uma vez.
 - `tools/medir-rolagem.mjs`: mede a rolagem da ficha numa tela de celular, com um dedo simulado, num
@@ -466,8 +487,8 @@ Com o Python instalado, rode `python tools/servidor-local.py` dentro desta pasta
 http://localhost:8766 no navegador. Ali o app não guarda cópia, e cada mudança aparece na hora.
 
 Para testar a cópia guardada e as atualizações de versão, rode `python tools/servidor-caminhos.py`
-e abra http://localhost:8767/Dados-de-Arkham-teste/ (ou `/Dados-de-Arkham/`): o app se comporta
-como publicado.
+e abra http://localhost:8767/badluck-teste/ (ou `/badluck/`): o app se comporta como publicado. Os
+endereços antigos (`/Dados-de-Arkham/`) mostram ali a página que leva aos novos.
 
 Os alertas do Guardião, a ficha e o PDF têm testes que rodam sem navegador, com o Node.js: `node --test
 tests/alertas.test.js tests/ficha.test.js tests/pdf.test.js` (é preciso listar os arquivos: o Node não

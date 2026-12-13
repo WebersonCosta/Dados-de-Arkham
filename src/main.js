@@ -27,10 +27,13 @@ const showVersion = release => {
 };
 showVersion();
 $('version').dataset.place = PLACE;
-if (PLACE !== 'oficial' && navigator.serviceWorker?.controller) {
-  navigator.serviceWorker.addEventListener('message', ev => { if (ev.data?.release) showVersion(ev.data.release); });
-  navigator.serviceWorker.startMessages();
-  navigator.serviceWorker.controller.postMessage('release');
+const sw = navigator.serviceWorker;
+if (PLACE !== 'oficial' && sw) {
+  const ask = () => sw.controller.postMessage('release');
+  sw.addEventListener('message', ev => { if (ev.data?.release) showVersion(ev.data.release); });
+  sw.startMessages();
+  if (sw.controller) ask();
+  else sw.addEventListener('controllerchange', ask, { once: true });   // primeira visita: a cópia assume depois
 }
 
 // o endereço de teste guarda as suas escolhas à parte, sem mexer nas do app oficial

@@ -40,7 +40,22 @@ Guardião (SAN e PV) e tirar um lugar da mesa. A 1.5 ajustou os alertas (o aviso
 histórico só apaga no "Apagar") e consertou a folha dos valores que fechava ao clicar num campo, no
 PC. A 1.6 trouxe a logo nova, em 3D, nos ícones do app e na prévia dos links (o convite da mesa).
 
-- Próximo envio para o teste: subir o `RELEASE` do `sw.js` para 27.
+- Próximo envio para o teste: subir o `RELEASE` do `sw.js` para 28.
+- **O endereço novo, `badluck` (envio `teste 27`, 13/12/2026).** Com a rolagem leve e o PDF testados no
+  celular, Weberson decidiu: "Quero trocar o endereço já nesta atualização, no momento ninguém ainda
+  criou fichas oficiais, só testes. E ainda, ninguém vai jogar hoje."
+  - Dois repositórios novos, `badluck` e `badluck-teste`, em vez de renomear os antigos: um repositório
+    renomeado deixa o endereço antigo em "página não encontrada"; com os novos, nada sai do ar, e tudo se
+    desfaz com um envio. Os antigos, `Dados-de-Arkham` e `Dados-de-Arkham-teste`, ficam só com a página que
+    leva ao novo (veja "O endereço antigo") e **não podem ser apagados nem renomeados**.
+  - Em minúsculas porque o endereço do GitHub Pages diferencia maiúsculas (`/dados-de-arkham/` dá 404), e
+    assim dá para ditar numa call.
+  - O que mudou no app: o caminho no `index.html` e no `sw.js`, o `og:image`, os nomes das cópias
+    guardadas e o `id` dos manifestos. O servidor da mesa não mudou (confere só a origem). O que cada um
+    guardou continua no Android e no computador (a origem e os nomes `arkham-*` são os mesmos); no
+    iPhone, o ícone novo começa vazio.
+  - No mesmo envio: na primeira visita ao endereço de teste, o canto já mostra o número do envio (antes, só
+    a partir da segunda: a cópia do app assume depois de a página abrir).
 - **A rolagem mais leve (envio `teste 26`, 13/12/2026).** Weberson testou o `teste 25` no celular: a ficha
   funcionou bem, mas a rolagem da tela não estava tão leve quanto gostaria ("acho que o sistema está
   ficando pesado"). Pediu a explicação antes de qualquer mudança e, com ela, disse "Pode pausar".
@@ -101,17 +116,9 @@ PC. A 1.6 trouxe a logo nova, em 3D, nos ícones do app e na prévia dos links (
     título, o `og:title` e o nome no iPhone), os manifestos ("BadLuck" e "BadLuck Teste" embaixo do
     ícone) e o texto do arquivo da ficha. O `theme.title` passou a ser o nome do tema ("Arkham"), que
     ainda não aparece: vai servir quando houver outros temas. Ficaram os nomes que ninguém vê
-    (`arkham-*`, os caches `dados-de-arkham-*`, `mesa-arkham`), para não perder o que está guardado, e
-    a descrição de `server/package.json` (mudar `server/` pediria publicar a mesa oficial de novo).
-  - Falta decidir o endereço, que vem do nome do repositório (`Dados-de-Arkham`). Trocado o
-    repositório, o endereço antigo dá "página não encontrada" (o GitHub redireciona o repositório, mas
-    não o site do Pages), e quem tem o app instalado continua abrindo a cópia guardada da versão
-    antiga (um `sw.js` só é trocado por outro no mesmo endereço). Então o endereço antigo precisaria
-    de um repositório com uma página que leva ao novo e um `sw.js` que se desliga, e todos
-    instalariam o ícone de novo (no Android os dados guardados continuam, porque a origem é a mesma;
-    no iPhone, o ícone novo começa vazio). O `index.html` descobre o lugar pelo caminho e o `og:image`
-    aponta para o endereço oficial: mudam junto. A mesa não muda (ela confere só a origem,
-    `https://webersoncosta.github.io`). Melhor junto com a publicação da 1.7.
+    (`arkham-*`, `mesa-arkham`), para não perder o que está guardado, e a descrição de
+    `server/package.json` (mudar `server/` pediria publicar a mesa oficial de novo).
+  - O endereço mudou depois, junto com a publicação da 1.7 (veja "O endereço novo", acima).
   - Evitar "Call of Cthulhu" e "Chamado de Cthulhu" no nome (marca da Chaosium).
 - **A ficha do investigador (fase 4, primeiro envio; `teste 19`, 10/12/2026).** Weberson, lendo o
   capítulo 3 do livro, decidiu criar a ficha dentro do app (o caminho B do debate, que está no plano,
@@ -357,8 +364,8 @@ ou secreta protegida no servidor, o Guardião, a mesa ritual 3D e as 5 fases) es
   explicado no README ("Rolagens especiais"), e foi testado.
 
 **Atualizações e os dois endereços**
-- O `sw.js` guarda cada versão inteira (`dados-de-arkham-v<RELEASE>` no oficial,
-  `dados-de-arkham-teste-v<RELEASE>` no teste) e o app sempre abre dela. A versão nova é baixada
+- O `sw.js` guarda cada versão inteira (`badluck-v<RELEASE>` no oficial, `badluck-teste-v<RELEASE>` no
+  teste; até a 1.6, no endereço antigo, `dados-de-arkham-…`) e o app sempre abre dela. A versão nova é baixada
   com `?v=<RELEASE>` (para o GitHub mandar o arquivo recém-publicado, e não uma cópia de até 10
   minutos atrás), tudo ou nada. Quando ela assume, a página recarrega antes do primeiro toque ou
   quando sai da tela; página que abriu quebrada recarrega na hora. O registro do `sw.js` fica no
@@ -376,6 +383,25 @@ ou secreta protegida no servidor, o Guardião, a mesa ritual 3D e as 5 fases) es
 - O nome e o número no canto (`showVersion`, em `main.js`): `BadLuck · vX.Y` no oficial; `BadLuck ·
   vX.Y · teste N` no teste, em que N é o `RELEASE` (o número chega quando o `sw.js` responde). Até a
   1.6, só o número (`v1.1`, `v1.1 · teste 5`), e o nome, Dados de Arkham, ficava grande no alto.
+
+**O endereço antigo** (`tools/endereco-antigo/`; desde a 1.7)
+- A pasta é publicada inteira na `main` dos dois repositórios antigos, por cima do que está lá (os comandos
+  estão no README). O mesmo arquivo serve aos dois: descobre o destino pelo `-teste` do caminho.
+- `sw.js`: assume no lugar do antigo, apaga só as cópias `dados-de-arkham-…` e se desliga. A página antiga
+  (da 1.1 em diante) recarrega sozinha quando ele assume, como numa atualização: antes do primeiro toque, ou
+  quando o app sai da tela. É por causa dele que as cópias novas têm outro nome: no mesmo site, um app
+  apagaria a cópia do outro.
+- `index.html`: no navegador, vai direto para o endereço novo, com o `?aba` e o `#mesa=CÓDIGO` do convite.
+  No ícone instalado (`navigator.standalone` ou `display-mode`), fica e explica a troca do ícone, com os
+  passos de cada aparelho: fora do endereço antigo, o app abriria ali dentro com uma barra do navegador por
+  cima, e o ícone continuaria velho.
+- O `id` dos manifestos: o da 1.6, `./`, vale a raiz do site (é contado a partir da origem, e não da pasta;
+  conferido com o `Page.getAppId` do Chrome). Com o mesmo `id`, o Chrome trataria os dois como um app só, e
+  quem tem o antigo poderia não conseguir instalar o novo; por isso o novo é `/badluck/`.
+- Ensaiado num Chrome à parte, com um servidor imitando os quatro endereços e com as versões 1.0, 1.1, 1.6 e
+  `teste 26` guardadas de verdade: a passagem, o convite antigo, o app em uso (não interrompe), o ícone, o
+  teste ao lado do oficial, o endereço novo aberto antes do antigo e o uso sem internet. Na primeira vez, o
+  app antigo aparece por alguns segundos antes da troca.
 
 **Ícones** (desde o envio `teste 17`, a pedido de Weberson)
 - A logo é `icons/logo3D.jpg` (1024 × 1024, dada por Weberson): o d20 de osso com o olho verde, os
@@ -764,9 +790,9 @@ rótulo, os valores e a ficha)
 
 ## Fluxo: desenvolver, testar e publicar
 
-- Repositório principal: https://github.com/WebersonCosta/Dados-de-Arkham (`main` = oficial,
+- Repositório principal: https://github.com/WebersonCosta/badluck (`main` = oficial,
   publicada pelo GitHub Pages; `desenvolvimento` = trabalho novo).
-- Repositório do teste: https://github.com/WebersonCosta/Dados-de-Arkham-teste (só a `main`,
+- Repositório do teste: https://github.com/WebersonCosta/badluck-teste (só a `main`,
   publicada no endereço de teste; no git local, o atalho `teste`).
 - A cada etapa: trabalhar na `desenvolvimento` → subir o `RELEASE` → commit → `git push origin
   desenvolvimento` → atualizar o teste com um commit novo por cima (comandos no README, "Para
@@ -794,8 +820,8 @@ rótulo, os valores e a ficha)
 
 - `python tools/servidor-local.py` → http://localhost:8766 (sem cópia guardada: cada mudança
   aparece na hora). Há uma configuração "dados" em `.claude/launch.json` (fora do git).
-- `python tools/servidor-caminhos.py` → http://localhost:8767/Dados-de-Arkham-teste/ ou
-  `/Dados-de-Arkham/`: como publicado, com a cópia guardada. Para testar uma atualização, suba o
+- `python tools/servidor-caminhos.py` → http://localhost:8767/badluck-teste/ ou `/badluck/`: como
+  publicado, com a cópia guardada (e, nos endereços antigos, a página que leva aos novos). Para testar uma atualização, suba o
   `RELEASE` e chame `registration.update()`; depois volte o número e apague as cópias e os
   registros de teste.
 - Em `localhost` a página expõe `window.__dados` (`tapKind`, `setFormula`, `showResult`,

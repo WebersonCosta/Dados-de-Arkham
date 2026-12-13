@@ -3,7 +3,7 @@
   "short_name": "BadLuck",
   "description": "Rolador de dados 3D para RPG, à luz de velas.",
   "lang": "pt-BR",
-  "id": "./",
+  "id": "/badluck/",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",

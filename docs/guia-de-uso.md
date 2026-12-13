@@ -1,19 +1,16 @@
 # Guia de uso: BadLuck
 
-Atualizado em 13/12/2026: versão oficial **1.6**, publicada em 15/11/2026, com a logo nova, em 3D,
-nos ícones do app e na prévia dos links (veja "Instalar na tela inicial"). A 1.4 e a 1.5, de
-14/11/2026, trouxeram para a mesa compartilhada os alertas do Guardião e o "Tirar alguém" (veja "Mesa
-compartilhada"). O endereço de teste (envio "teste 26") já tem a **ficha do investigador**, frente e
-verso, num papel antigo e claro, que também se salva em **PDF** e rola mais leve no celular, o alto da
-tela sem o nome do app e o **nome novo do app, BadLuck**, ainda não publicados (veja "Ficha do
-investigador" e "A tela").
+Atualizado em 13/12/2026: versão oficial **1.7**, publicada em 13/12/2026, com a **ficha do
+investigador**, frente e verso, num papel antigo e claro, que também se salva em arquivo e em **PDF**
+(veja "Ficha do investigador"), o alto da tela livre para os dados e o nome novo do app, **BadLuck**, com
+**endereço novo** (veja "Quem já usava o Dados de Arkham").
 
 O BadLuck é um rolador de dados 3D para RPG, feito para *Call of Cthulhu* (7ª edição). Até a versão
-1.6, ele se chamava **Dados de Arkham**, o nome que o endereço oficial ainda mostra. Os
-dados caem numa mesa de madeira, à luz de velas, e o resultado é a face que ficou para cima, como
-num dado de verdade. O app abre no navegador do celular ou do computador, pode ser instalado na
-tela inicial e, depois da primeira abertura, funciona sem internet. Desde a versão 1.2, o Guardião
-e até 6 jogadores podem rolar juntos, cada um no seu aparelho, pela **mesa compartilhada**.
+1.6, ele se chamava **Dados de Arkham**. Os dados caem numa mesa de madeira, à luz de velas, e o
+resultado é a face que ficou para cima, como num dado de verdade. O app abre no navegador do celular ou
+do computador, pode ser instalado na tela inicial e, depois da primeira abertura, funciona sem internet.
+Desde a versão 1.2, o Guardião e até 6 jogadores podem rolar juntos, cada um no seu aparelho, pela
+**mesa compartilhada**.
 
 ## Sumário
 
@@ -37,16 +34,16 @@ e até 6 jogadores podem rolar juntos, cada um no seu aparelho, pela **mesa comp
 
 | | Endereço | Versão | O que tem |
 | --- | --- | --- | --- |
-| **Oficial** | https://webersoncosta.github.io/Dados-de-Arkham/ | 1.6 | Tudo o que está neste guia |
-| **Teste** | https://webersoncosta.github.io/Dados-de-Arkham-teste/ | 1.7 em preparo (teste 26) | A próxima versão: é onde as novidades aparecem primeiro, para testar |
+| **Oficial** | https://webersoncosta.github.io/badluck/ | 1.7 | Tudo o que está neste guia |
+| **Teste** | https://webersoncosta.github.io/badluck-teste/ | 1.7 (teste 27) | É onde as novidades aparecem primeiro, para testar; por enquanto, igual ao oficial |
 
-- O número da versão aparece pequeno no canto de baixo da tela, à direita: **v1.6** no oficial e
-  **BadLuck · v1.7 · teste 26** no teste, em vermelho (no teste, o nome do app vai junto, porque
-  saiu do alto da tela). O número depois de "teste" sobe a cada envio: é o jeito de saber se a
-  versão nova já chegou.
+- O endereço é todo em **letras minúsculas**: com maiúsculas, aparece "página não encontrada".
+- O nome do app e o número da versão aparecem pequenos no canto de baixo da tela, à direita:
+  **BadLuck · v1.7** no oficial e **BadLuck · v1.7 · teste 27** no teste, em vermelho. O número depois
+  de "teste" sobe a cada envio: é o jeito de saber se a versão nova já chegou.
 - Os dois endereços não se misturam. Cada um guarda à parte as preferências, as fórmulas favoritas
-  e a cópia para usar sem internet. Instalado, o oficial se chama **Arkham** (na 1.7, **BadLuck**)
-  e o teste, **BadLuck Teste** (até o envio "teste 20", **Arkham Teste**).
+  e a cópia para usar sem internet. Instalado, o oficial se chama **BadLuck** e o teste,
+  **BadLuck Teste**.
 - A mesa compartilhada também é separada: o endereço oficial usa a mesa oficial, e o de teste, a
   mesa de teste. Os valores do investigador guardados num endereço não passam para o outro.
 
@@ -71,22 +68,21 @@ navegador ele funciona igual.
 Depois da primeira abertura, o app funciona sem internet. Só a mesa compartilhada precisa de
 conexão.
 
-**O ícone novo (desde a versão 1.6).** O ícone passou a ser a logo em 3D: o d20 de osso com o olho
-verde, os tentáculos e o anel de runas. Quem já tinha o app instalado:
-- **no Android**, o Chrome troca o ícone sozinho, mas pode levar alguns dias (às vezes ele pergunta
-  antes). Para ver na hora, desinstale o app e instale de novo: nada guardado se perde;
-- **no iPhone**, o ícone da tela de início não muda sozinho: tire o app da tela de início e adicione
-  de novo pelo Safari. Também nada guardado se perde.
+### Quem já usava o Dados de Arkham
 
-A imagem que aparece junto ao link do app e ao convite da mesa, no Discord e no WhatsApp, também é a
-logo nova. Os apps de conversa podem mostrar a imagem antiga por algumas horas depois da publicação.
+O app mudou de nome e de endereço em 13/12/2026, junto com a versão 1.7.
+
+- **Links, favoritos e convites antigos** continuam valendo: o endereço antigo leva sozinho ao novo. Na
+  primeira vez, o app antigo ainda aparece por alguns segundos; se você já estiver usando, a troca espera
+  você sair do app.
+- **O ícone na tela inicial** não muda sozinho. Tocando nele, aparece o aviso **O app mudou de
+  endereço**, com os passos: abrir o endereço novo, instalar e apagar o ícone antigo.
+- **O que estava guardado** (preferências, fórmulas favoritas e valores) continua no endereço novo, no
+  Android e no computador, se for o mesmo navegador. **No iPhone, o ícone novo começa vazio.**
 
 ## 3. A tela
 
-- **No alto, à direita:** os botões **Som**, **Ambiente**, **Ficha** (por enquanto, só no endereço
-  de teste) e **Mesa**. Na versão 1.6, o nome do app ainda aparece grande no alto, à esquerda, com o
-  que está escolhido embaixo dele ("Teste percentual · d100"…); no endereço de teste os dois já
-  saíram, para os dados terem mais espaço, e o nome foi, pequeno, para o canto de baixo.
+- **No alto, à direita:** os botões **Som**, **Ambiente**, **Ficha** e **Mesa**.
 - **No meio:** a mesa de madeira, com velas, um livro antigo e papéis. É ali que os dados caem.
 - **Embaixo, a bandeja:** os dados **D4, D6, D8, D10, D12, D20** e **D100**. Logo acima deles:
   - com o d100 escolhido: **penalidade 2 · 1**, **Normal** e **bônus 1 · 2**;
@@ -95,8 +91,7 @@ logo nova. Os apps de conversa podem mostrar a imagem antiga por algumas horas d
 - **Dentro de uma mesa compartilhada**, aparece mais uma linha acima da bandeja:
   quem vê a rolagem, **Rótulo**, **Rolagens** e, para os jogadores, os valores do investigador
   (**PV · SAN**).
-- **No canto de baixo, à direita:** o número da versão (no endereço de teste, junto com o nome do
-  app).
+- **No canto de baixo, à direita:** o nome do app e o número da versão.
 
 ## 4. Rolar os dados
 
@@ -308,9 +303,8 @@ O Guardião não tem valores próprios.
   diferença) e voltam sozinhos na próxima sessão, em qualquer mesa. Outro nome começa com os valores
   vazios.
 - **Sem conexão:** dá para ajustar do mesmo jeito; os valores vão para a mesa quando a conexão voltar.
-- **Com a ficha do investigador** (no endereço de teste): os máximos vêm da ficha e aparecem
-  tracejados na folha dos valores, sem dar para escrever; o valor atual é o mesmo na ficha e na folha
-  (veja "Ficha do investigador").
+- **Com a ficha do investigador:** os máximos vêm da ficha e aparecem tracejados na folha dos valores,
+  sem dar para escrever; o valor atual é o mesmo na ficha e na folha (veja "Ficha do investigador").
 
 **Quem vê e quem muda**
 
@@ -411,27 +405,24 @@ Para um lugar ocupado por engano, ou de alguém que trocou de aparelho e aparece
 ### Testar com vários aparelhos num computador só
 
 No endereço de teste, acrescente `?aba` ao endereço (por exemplo,
-`https://webersoncosta.github.io/Dados-de-Arkham-teste/?aba`). Cada aba aberta assim conta como um
+`https://webersoncosta.github.io/badluck-teste/?aba`). Cada aba aberta assim conta como um
 aparelho diferente, e o título da aba mostra quem é quem.
 
 ## 10. Ficha do investigador
-
-*No endereço de teste (desde o envio "teste 19"), ainda não publicada.*
 
 O botão **Ficha**, no alto, abre a ficha do investigador: um formulário como a ficha de papel da 7ª
 edição, com as contas já feitas. Funciona dentro e fora de uma mesa, e é preenchido digitando (o app
 não rola as características por você).
 
-Desde o envio "teste 22", a ficha aparece num **papel antigo**, claro e amarelado, com tinta escura,
+A ficha aparece num **papel antigo**, claro e amarelado, com tinta escura,
 para ler sem cansar a vista. O resto do app continua escuro, à luz das velas.
 
-Desde o envio "teste 25", a ficha tem os dois lados, como a de papel. Os botões **Frente** e **Verso**,
-no alto, trocam de lado, e cada lado volta para onde você tinha parado. Na frente ficam as
-características, os valores, as armas e as perícias; no verso, os antecedentes, o equipamento e o
-dinheiro.
+Ela tem os dois lados, como a de papel. Os botões **Frente** e **Verso**, no alto, trocam de lado, e cada
+lado volta para onde você tinha parado. Na frente ficam as características, os valores, as armas e as
+perícias; no verso, os antecedentes, o equipamento e o dinheiro.
 
-Desde o envio "teste 26", a mesa de dados **descansa enquanto a ficha está aberta** no celular: a ficha rola
-mais leve e o aparelho trabalha menos. A mesa volta assim que você fecha a ficha. Se os dados ainda
+No celular, a mesa de dados **descansa enquanto a ficha está aberta**: a ficha rola mais leve e o
+aparelho trabalha menos. A mesa volta assim que você fecha a ficha. Se os dados ainda
 estiverem rolando quando ela abrir, o resultado sai normalmente.
 
 **Preencher a frente**
@@ -499,7 +490,7 @@ estiverem rolando quando ela abrir, o resultado sai normalmente.
   cores: o fundo claro ou escuro é o do programa em que você o abre.
 - **Abrir arquivo** lê uma ficha salva assim, também em outro aparelho. Se já existe uma ficha com o
   mesmo nome, o app pergunta antes de trocar.
-- **Salvar em PDF** (desde o envio "teste 23") faz uma folha A4, frente e verso, com a ficha inteira, no
+- **Salvar em PDF** faz uma folha A4, frente e verso, com a ficha inteira, no
   mesmo papel claro e com as mesmas letras, para ler fora do app, mandar para alguém ou imprimir. O PDF
   é salvo do mesmo jeito que o arquivo.
   - Os números mais escuros são os que você escreveu; os mais claros, o valor inicial.
@@ -519,7 +510,7 @@ estiverem rolando quando ela abrir, o resultado sai normalmente.
 - se **Som** e **Ambiente** estão ligados, o último dado ou fórmula e as fórmulas favoritas;
 - na mesa compartilhada: o nome do investigador e os valores dele, os últimos rótulos, a mesa em que
   você está, as rolagens esperando conexão e uma chave sorteada que identifica o aparelho;
-- as fichas dos investigadores, ao lado dos valores (no endereço de teste);
+- as fichas dos investigadores, ao lado dos valores;
 - no aparelho do Guardião, os alertas da mesa atual, que se apagam ao encerrar a mesa.
 
 **Na mesa compartilhada** (no servidor, só enquanto a mesa existe): o código, a escolha de quem vê
@@ -553,6 +544,7 @@ chave mesmo nunca sai do aparelho) e as rolagens. Tudo se apaga quando o Guardi�
 | 1.4 | 14/11/2026 | Na mesa compartilhada, os alertas do Guardião (SAN e PV) e tirar alguém da mesa |
 | 1.5 | 14/11/2026 | Os avisos dos alertas somem sozinhos e o histórico só apaga no "Apagar"; no PC, a folha dos valores não fecha mais ao clicar num campo |
 | 1.6 | 15/11/2026 | A logo nova, em 3D, nos ícones do app e na prévia dos links (o convite da mesa) |
+| 1.7 | 13/12/2026 | A ficha do investigador, frente e verso, que se salva em arquivo e em PDF; o nome novo, BadLuck, com endereço novo; o alto da tela livre para os dados |
 
 ## 13. Limitações atuais
 
@@ -610,7 +602,7 @@ chave mesmo nunca sai do aparelho) e as rolagens. Tudo se apaga quando o Guardi�
   as rolagens dos outros.
 - Não há chat: a conversa continua no Discord.
 - Valores do investigador:
-  - são só PV, SAN, Sorte e PM: escritos à mão, ou saindo da ficha (no endereço de teste);
+  - são só PV, SAN, Sorte e PM: escritos à mão, ou saindo da ficha;
   - os alertas para o Guardião são só de SAN e PV (veja "Alertas para o Guardião");
   - o Guardião não altera os valores de ninguém, e a escolha de quem vê não muda depois de criar a
     mesa;
@@ -631,7 +623,7 @@ chave mesmo nunca sai do aparelho) e as rolagens. Tudo se apaga quando o Guardi�
   plano gratuito do Cloudflare. Se um limite diário estourar (muito improvável numa sessão), a mesa
   compartilhada para até as 21h de Brasília; rolar sozinho continua funcionando.
 
-**Ficha do investigador** (no endereço de teste)
+**Ficha do investigador**
 
 - Até 12 armas (fora o Desarmado), 40 perícias a mais, 1.000 letras em cada antecedente e 1.500 no
   equipamento. O app não traz a lista de armas do livro: os dados de cada uma são escritos à mão.
@@ -651,7 +643,8 @@ chave mesmo nunca sai do aparelho) e as rolagens. Tudo se apaga quando o Guardi�
 | O que aparece | O que fazer |
 | --- | --- |
 | O número do canto continua o antigo depois de uma atualização | Espere alguns minutos, feche o app de vez e abra de novo |
-| A ficha rola pesada, aos trancos | Veja se o canto de baixo já mostra "teste 26" ou um número maior: desde esse envio, a mesa de dados descansa atrás da ficha |
+| "O app mudou de endereço" | O ícone é do endereço antigo: siga os passos do aviso para instalar o novo e apague o antigo |
+| "404" ou "página não encontrada" | Confira o endereço: é tudo em letras minúsculas, `webersoncosta.github.io/badluck` |
 | Sem som | Toque na tela uma vez e confira se **Som** e **Ambiente** estão ligados; no iPhone, desligue o modo silencioso |
 | "No máximo 8 dados na mesa" | Tire um dado da fórmula ou role em duas vezes |
 | O botão **PV · SAN** está pulsando | O investigador ainda não tem valores: toque nele e escreva os máximos (ou preencha a ficha) |
@@ -689,9 +682,9 @@ jogo é por voz no Discord, então só vale construir o que faz algo que a voz n
 - **Feita (fase 3), o painel do Guardião, versão enxuta:** os alertas e tirar alguém da mesa,
   publicados na versão 1.4 e ajustados na 1.5. As próximas novidades aparecem primeiro no endereço de
   teste.
-- **Em teste (fase 4), a ficha, primeiro degrau:** em vez de só carregar uma ficha pronta, a ficha é
-  criada dentro do app, frente e verso, com as contas feitas, salva e aberta em arquivo e salva em PDF
-  (veja "Ficha do investigador"). Depois, talvez: rolar as características com os dados, guiar a idade e
+- **Feita (fase 4), a ficha, primeiro degrau:** em vez de só carregar uma ficha pronta, a ficha é
+  criada dentro do app, frente e verso, com as contas feitas, salva e aberta em arquivo e salva em PDF,
+  publicada na versão 1.7 (veja "Ficha do investigador"). Depois, talvez: rolar as características com os dados, guiar a idade e
   a ocupação, o Guardião ver as fichas e ler uma ficha em PDF já preenchida.
 - **Fase 5, a ficha, segundo degrau:** perícias que se tocam para rolar, com o nível de sucesso.
 - **Fase 6, documentos e pistas:** o Guardião carrega imagens (mapas, cartas, fotos) e mostra para

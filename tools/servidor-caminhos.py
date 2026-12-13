@@ -2,8 +2,11 @@
 guarda no aparelho (sw.js) e as atualizações de versão.
 
 Uso:  python tools/servidor-caminhos.py   e abra
-      http://localhost:8767/Dados-de-Arkham-teste/   (como o endereço de teste)
-      http://localhost:8767/Dados-de-Arkham/         (como o oficial)
+      http://localhost:8767/badluck-teste/   (como o endereço de teste)
+      http://localhost:8767/badluck/         (como o oficial)
+
+Os endereços antigos (/Dados-de-Arkham-teste/ e /Dados-de-Arkham/) mostram, como na internet, a
+página que leva aos novos (tools/endereco-antigo).
 
 No servidor comum (tools/servidor-local.py) o app abre na raiz e não guarda cópia, para cada
 mudança aparecer na hora. Aqui ele se comporta como publicado: guarda a versão inteira e só troca
@@ -18,7 +21,8 @@ import urllib.parse
 
 PORT = 8767
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PATHS = ('/Dados-de-Arkham-teste/', '/Dados-de-Arkham/')
+OLD = os.path.join(ROOT, 'tools', 'endereco-antigo')
+PATHS = {'/badluck-teste/': ROOT, '/badluck/': ROOT, '/Dados-de-Arkham-teste/': OLD, '/Dados-de-Arkham/': OLD}
 
 mimetypes.add_type('text/javascript', '.js')
 mimetypes.add_type('text/css', '.css')
@@ -31,10 +35,11 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
     def translate_path(self, path):
         clean = urllib.parse.urlsplit(path).path
-        for prefix in PATHS:
+        for prefix, folder in PATHS.items():
             if clean.startswith(prefix):
+                self.directory = folder
                 return super().translate_path('/' + path[len(prefix):])
-        return os.path.join(ROOT, '.fora-dos-caminhos')   # fora dos dois caminhos: não existe
+        return os.path.join(ROOT, '.fora-dos-caminhos')   # fora desses caminhos: não existe
 
     def end_headers(self):
         self.send_header('Cache-Control', 'no-store')
@@ -51,5 +56,5 @@ class DualStackServer(http.server.ThreadingHTTPServer):
 
 
 if __name__ == '__main__':
-    print(f'Abra http://localhost:{PORT}/Dados-de-Arkham-teste/  (ou /Dados-de-Arkham/)')
+    print(f'Abra http://localhost:{PORT}/badluck-teste/  (ou /badluck/)')
     DualStackServer(('::', PORT), Handler).serve_forever()
