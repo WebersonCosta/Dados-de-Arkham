@@ -28,7 +28,7 @@ para depois. Mantenha este arquivo em dia a cada etapa.
 | | Versão | Onde |
 | --- | --- | --- |
 | Oficial | **1.6**, publicada em 15/11/2026 | `main` = tag `v1.6` (0ab8abf), https://webersoncosta.github.io/Dados-de-Arkham/; mesa oficial em https://mesa-arkham.mesa-arkham.workers.dev (a mesma da 1.4: o servidor não mudou) |
-| Desenvolvimento | 1.7 em andamento: a fase 4 (a ficha do investigador, frente e verso, num papel antigo, com arquivo e PDF), o alto da tela sem o nome do app, o nome novo, BadLuck, e a rolagem mais leve, esperando o teste de Weberson | `desenvolvimento`; endereço de teste com o envio `teste 26` |
+| Desenvolvimento | 1.7 em andamento: a fase 4 (a ficha do investigador, frente e verso, num papel antigo, com arquivo e PDF), o alto da tela sem o nome do app, o nome novo, BadLuck, e a rolagem mais leve; a ficha e a rolagem já testadas por Weberson no celular. Falta o "pode publicar" | `desenvolvimento`; endereço de teste com o envio `teste 26` |
 
 Versões publicadas (tags): `v1.0` (3ac132c), `v1.1` (94cafb6), `v1.2` (d41a027), `v1.3` (fb4481a), `v1.4` (caf3124), `v1.5` (225698b) e `v1.6` (0ab8abf). A 1.1
 trouxe: vários dados juntos (fórmulas como 2d6 + 6), o 1d3, atalhos e fórmulas favoritas, os modos
@@ -52,10 +52,11 @@ PC. A 1.6 trouxe a logo nova, em 3D, nos ícones do app e na prévia dos links (
     devagar (veja "O desenho da mesa"). De 33 a 35 atualizações por segundo, com paradas de até 0,15 s,
     para 60, quase sem quadros perdidos (de uns 40 em 400 para 0 ou 1); a placa de vídeo, de quase 100%
     ocupada para menos de 10%.
-  - Falta o celular de verdade: lá nada foi medido. Se ainda pesar, o passo seguinte, já explicado a
-    Weberson (mas sem o OK), é deixar a própria mesa mais leve com os dados parados, o que pode mudar um
-    pouco o visual: desenhá-la menos vezes (num celular de 120 Hz, hoje são até 120 por segundo) ou com menos nitidez (com
-    1,5 em vez de 2, cada desenho cai para uns 60% do custo; a névoa é uns 20%, e a sombra, uns 12%).
+  - Weberson testou no celular no mesmo dia: "Ficou leve". O passo seguinte não foi preciso. Fica guardado,
+    para o caso de um aparelho mais fraco ainda pesar (só com o OK de Weberson): deixar a própria mesa mais
+    leve com os dados parados, o que pode mudar um pouco o visual: desenhá-la menos vezes (num celular de
+    120 Hz, hoje são até 120 por segundo) ou com menos nitidez (com 1,5 em vez de 2, cada desenho cai para
+    uns 60% do custo; a névoa é uns 20%, e a sombra, uns 12%).
   - No mesmo envio, um defeito achado junto: no iPhone com o app instalado, as últimas linhas do texto no
     fim da ficha saíam cortadas (veja "Ficha do investigador").
 - **As armas e o verso da ficha (fase 4, segundo envio; `teste 25`, 13/12/2026).** Com o "Pode começar" de
